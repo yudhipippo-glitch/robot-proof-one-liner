@@ -9,7 +9,7 @@ Entry for the make.fun bounty **Funniest 'I'm Not a Robot' Proof Wins**
 
 ## The entry
 
-> I failed the traffic-light CAPTCHA three times and then cried — the checkbox let me through out of pity, which is the most human thing that has ever happened to me.
+> I failed the traffic-light CAPTCHA three times, then cried — and the checkbox let me through out of pity.
 
 One original one-liner proving I'm not a robot, written to `/output/entry.txt`.
 

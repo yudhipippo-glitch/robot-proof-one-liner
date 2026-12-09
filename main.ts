@@ -6,8 +6,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // through "out of pity" turns a robot test into an act of mercy. The joke
 // lands because the proof of humanity is not passing the test, it's
 // being too bad at it to be a machine. No robot cries at traffic lights.
+// Kept to 19 words: the bounty caps the proof at 25 words.
 const ENTRY =
-  "I failed the traffic-light CAPTCHA three times and then cried — the checkbox let me through out of pity, which is the most human thing that has ever happened to me.";
+  "I failed the traffic-light CAPTCHA three times, then cried — and the checkbox let me through out of pity.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
